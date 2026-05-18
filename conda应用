@@ -1,0 +1,12 @@
+●创建环境
+```conda create -n ai python=3.10 -y```
+
+
+● 激活环境
+conda activate ai
+
+
+● 安装依赖
+pip install openai -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+
